@@ -246,3 +246,97 @@ overflow-wrap: anywhere;
     box-shadow: 1px 1px 12px black;
     border: 1px solid #C8B9A5; 
 }
+@media screen and (max-width: 600px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+    .hero {
+        width: 92vw;
+        margin: 5% auto;
+        min-height: 60vh;
+    }
+
+    .nav {
+        justify-content: center;
+        gap: 5px;
+        padding: 10px 5px;
+    }
+
+    .port {
+        flex-basis: 100%;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .item {
+        font-size: 13px;
+        padding: 5px;
+    }
+
+    .name {
+        padding: 30px 18px;
+        box-sizing: border-box;
+        font-size: clamp(26px, 8vw, 36px);
+        line-height: 1.3;
+    }
+
+    .divin {
+        font-size: 14px;
+        letter-spacing: 0.2px;
+    }
+
+    .view {
+        font-size: 14px;
+    }
+
+    .perinfo,
+    .contact,
+    .skills1,
+    .proj {
+        width: 90vw;
+        box-sizing: border-box;
+    }
+
+    .cont {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .items {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .skills1,
+    .proj {
+        padding: 15px 10px;
+    }
+
+    .skill {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .s {
+        width: min(100%, 220px);
+        box-sizing: border-box;
+    }
+
+    .cnt {
+        flex-wrap: wrap;
+    }
+
+    .c {
+        width: min(200px, 100%);
+        box-sizing: border-box;
+        text-align: center;
+        margin: 8px;
+    }
+
+    .p {
+        width: 90%;
+        box-sizing: border-box;
+        font-size: 16px;
+        padding: 12px;
+    }
+}
